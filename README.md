@@ -65,7 +65,7 @@ Below is a curated selection of my open-source projects, focused on **developer 
 
 ### 🦀 Rust Projects
 
-- **[Chioron](https://github.com/waldirborbajr/chiron)**  
+- **[Chiron](https://github.com/waldirborbajr/chiron)**  
   A lightweight Rust and Axum LLM API that automatically chooses an inference strategy based on the available system memory.
   
 - **[NoIPClient](https://github.com/waldirborbajr/NoIPClient)**  
